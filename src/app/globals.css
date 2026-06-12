@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFFDF9; /* Elegant cream-white background */
+  --foreground: #1C1A17; /* Luxury charcoal text */
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-serif: var(--font-cormorant), serif;
+  --font-sans: var(--font-montserrat), sans-serif;
+  
+  /* SLNS Premium Gold Palette */
+  --color-gold-50: #F9F5EB;
+  --color-gold-100: #F3EAD3;
+  --color-gold-200: #E6D1A0;
+  --color-gold-300: #D8B76E;
+  --color-gold-400: #CA9E41;
+  --color-gold-500: #B8860B;
+  --color-gold-600: #AA7C11; /* Brand Primary Gold */
+  --color-gold-700: #8C6409;
+  --color-gold-800: #6E4E07;
+  --color-gold-900: #503804;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-montserrat), var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom visual polish */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFDF9;
+}
+::-webkit-scrollbar-thumb {
+  background: #E6D1A0;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #AA7C11;
+}
+
+/* Luxury card shadow style */
+.luxury-shadow {
+  box-shadow: 0 10px 30px -15px rgba(170, 124, 17, 0.15);
+}
+
+.luxury-shadow-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.luxury-shadow-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -20px rgba(170, 124, 17, 0.25);
+  border-color: #E6D1A0;
+}
+
+/* Gradient background rules */
+.gold-gradient {
+  background: linear-gradient(135deg, #FFFDF9 0%, #F3EAD3 100%);
+}
+
+.gold-gradient-dark {
+  background: linear-gradient(135deg, #1C1A17 0%, #2A2622 100%);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #AA7C11 0%, #D8B76E 50%, #AA7C11 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
